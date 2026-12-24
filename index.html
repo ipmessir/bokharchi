@@ -1,559 +1,113 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<meta name="description" content="بخارچی؛ فروشگاه لوازم خانگی با انتخابی دقیق، تجربه خرید آسان و محصولات متنوع.">
-<title>بخارچی | انتخاب درست برای خانه</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- FLAT LAYOUT: all site files (html/css/js/images/icons) live in ONE folder, no sub-folders. -->
+<script src="guard.js?v=3.1"></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#173ea2">
+<title>بخارچی | فروشگاه آنلاین لوازم خانگی</title>
+<meta name="description" content="خرید آنلاین یخچال، لباسشویی، اسپلیت، تلویزیون، بخاری و لوازم آشپزخانه از برندهای معتبر با ضمانت اصالت کالا و ارسال به سراسر کشور.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="بخارچی">
+<link rel="canonical" href="https://ipmessir.github.io/bokharchi/">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بخارچی">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="بخارچی | فروشگاه آنلاین لوازم خانگی">
+<meta property="og:description" content="خرید آنلاین یخچال، لباسشویی، اسپلیت، تلویزیون، بخاری و لوازم آشپزخانه از برندهای معتبر با ضمانت اصالت کالا و ارسال به سراسر کشور.">
+<meta property="og:url" content="https://ipmessir.github.io/bokharchi/">
+<meta property="og:image" content="https://ipmessir.github.io/bokharchi/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="بخارچی | فروشگاه آنلاین لوازم خانگی">
+<meta name="twitter:description" content="خرید آنلاین یخچال، لباسشویی، اسپلیت، تلویزیون، بخاری و لوازم آشپزخانه از برندهای معتبر با ضمانت اصالت کالا و ارسال به سراسر کشور.">
+<meta name="twitter:image" content="https://ipmessir.github.io/bokharchi/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;450;500;600;700&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://images.unsplash.com">
-
-<style>
-:root{
-  --ink:#172a30;
-  --muted:#758187;
-  --line:#e9edef;
-  --paper:#f5f7f7;
-  --white:#fff;
-  --brand:#174653;
-  --brand-2:#236777;
-  --lime:#d9e7a5;
-  --coral:#e9775c;
-  --shadow:0 12px 34px rgba(20,49,57,.08);
-  --font:"IRANYekan","IRANYekanX","IBM Plex Sans Arabic",Tahoma,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:125px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
-button,input{font:inherit}
-button,a{-webkit-tap-highlight-color:transparent}
-button{cursor:pointer}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.container{width:min(1240px,92%);margin-inline:auto}
-.icon{width:20px;height:20px;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.announcement{height:34px;background:var(--brand);color:#eaf2f3;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.1px}
-.announcement b{color:var(--lime);font-weight:600;margin-inline:4px}
-.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.head-main{min-height:78px;display:flex;align-items:center;gap:34px}
-.brand{display:flex;align-items:center;gap:9px;min-width:145px}
-.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--brand);display:grid;place-items:center;color:white;box-shadow:0 5px 12px #17465330}
-.brand-mark svg{width:21px;height:21px}
-.brand-name{font-size:23px;font-weight:700;letter-spacing:-1.3px;color:var(--brand)}
-.brand-name i{font-style:normal;color:var(--coral)}
-.search{height:45px;max-width:600px;flex:1;position:relative}
-.search input{height:100%;width:100%;border:1px solid transparent;background:#f1f4f4;border-radius:8px;padding:0 46px 0 16px;outline:none;font-size:12px;color:var(--ink);transition:.2s}
-.search input:focus{background:white;border-color:#a9c2c7;box-shadow:0 0 0 3px #1746530d}
-.search .icon{position:absolute;right:15px;top:13px;color:#77878b}
-.head-actions{display:flex;align-items:center;gap:21px;margin-right:auto}
-.head-action{border:0;background:none;color:#425157;display:flex;align-items:center;gap:8px;font-size:11px;white-space:nowrap}
-.head-action .icon{width:21px;height:21px;color:var(--brand)}
-.cart-trigger{position:relative}
-.cart-bubble{position:absolute;right:10px;top:-9px;min-width:16px;height:16px;border-radius:20px;background:var(--coral);color:white;font-size:9px;display:grid;place-items:center;padding:0 4px}
-.nav-wrap{border-top:1px solid #f2f4f4}
-.nav{height:43px;display:flex;align-items:center;gap:27px;font-size:11px;color:#536167}
-.nav a{height:100%;display:flex;align-items:center;position:relative;white-space:nowrap}
-.nav a:hover,.nav a.active{color:var(--brand)}
-.nav .nav-category{font-weight:700;color:var(--brand);gap:7px}
-.nav .nav-category .icon{width:17px}
-.nav-spacer{flex:1}
-.nav-note{font-size:10px;color:var(--muted)}
-.hero{margin-top:22px;position:relative;min-height:420px;overflow:hidden;border-radius:13px;background:#dce4e2;isolation:isolate}
-.hero-photo{position:absolute;inset:0;z-index:-2;background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1900&q=85');background-size:cover;background-position:center 55%;transform:scale(1.025);animation:heroSettle 1.2s ease-out both}
-.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,rgba(13,42,49,.96) 0%,rgba(13,42,49,.88) 30%,rgba(13,42,49,.28) 67%,rgba(13,42,49,.02) 100%)}
-.hero-copy{padding:60px 6.5%;max-width:620px;color:white;animation:rise .75s .1s both}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#e4edcf;font-size:10px;font-weight:600;letter-spacing:.2px}
-.eyebrow:before{content:"";width:20px;height:1px;background:var(--lime)}
-.hero h1{font-size:clamp(30px,4.2vw,49px);line-height:1.55;letter-spacing:-1.6px;margin:17px 0 12px;font-weight:700}
-.hero h1 span{color:var(--lime)}
-.hero-copy p{font-size:12px;line-height:2.25;color:#d4e0e1;max-width:410px;margin:0}
-.hero-ctas{display:flex;align-items:center;gap:18px;margin-top:27px}
-.btn-primary{border:0;border-radius:6px;padding:13px 20px;background:var(--lime);color:#203b3f;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:16px;transition:transform .25s,box-shadow .25s}
-.btn-primary:hover{transform:translateY(-3px);box-shadow:0 9px 22px #0002}
-.btn-link{font-size:11px;color:#fff;display:inline-flex;align-items:center;gap:8px}
-.hero-index{position:absolute;left:28px;bottom:25px;color:#ffffffa8;font-size:10px;direction:ltr}
-.hero-index b{font-size:19px;color:white;font-weight:500;margin-left:6px}
-.category-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:23px 0 54px}
-.category{min-height:124px;background:white;border:1px solid var(--line);border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.category:hover{transform:translateY(-5px);border-color:#c5d5d8;box-shadow:var(--shadow)}
-.category-visual{width:53px;height:53px;border-radius:50%;background:#eef3f1;display:grid;place-items:center;color:var(--brand);transition:transform .35s}
-.category:hover .category-visual{transform:rotateY(18deg) rotateX(-9deg) scale(1.06)}
-.category-visual .icon{width:27px;height:27px;stroke-width:1.5}
-.category span{font-size:11px;font-weight:600}
-.section{margin:54px auto}
-.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:19px}
-.section-title{font-size:19px;font-weight:700;letter-spacing:-.4px}
-.section-sub{font-size:10px;color:var(--muted);margin-top:5px}
-.text-link{font-size:11px;color:var(--brand);font-weight:600;display:inline-flex;align-items:center;gap:8px}
-.text-link:hover{color:var(--coral)}
-.promo-row{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}
-.promo{position:relative;overflow:hidden;min-height:205px;border-radius:10px;padding:28px 30px;display:flex;align-items:center;isolation:isolate}
-.promo-dark{background:#173f4a;color:white}
-.promo-light{background:#e8edeb;color:var(--ink)}
-.promo .promo-copy{position:relative;z-index:2;max-width:58%}
-.promo-kicker{font-size:10px;display:inline-block;margin-bottom:10px;color:#d6e5ad}
-.promo-light .promo-kicker{color:#7a8d75}
-.promo h3{font-size:20px;line-height:1.8;margin:0;font-weight:700}
-.promo p{font-size:10px;line-height:2;color:#c6d5d6;margin:6px 0 0}
-.promo-light p{color:#748087}
-.promo img{position:absolute;left:0;bottom:-13px;width:48%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 13px #0002);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.promo:hover img{transform:translateY(-7px) rotate(-2deg) scale(1.045)}
-.promo-light img{width:46%;height:110%;bottom:-18px}
-.promo-action{margin-top:15px;display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;color:var(--lime)}
-.promo-light .promo-action{color:var(--brand)}
-.products-toolbar{display:flex;align-items:center;gap:8px;margin-bottom:16px;overflow:auto;scrollbar-width:none}
-.products-toolbar::-webkit-scrollbar{display:none}
-.filter-chip{border:1px solid #e4e9e9;background:white;color:#647178;padding:8px 13px;border-radius:5px;white-space:nowrap;font-size:10px;transition:.2s}
-.filter-chip.active,.filter-chip:hover{background:var(--brand);color:white;border-color:var(--brand)}
-.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
-.product{background:white;border:1px solid var(--line);border-radius:9px;padding:11px;position:relative;min-width:0;transition:transform .28s,box-shadow .28s,border-color .28s}
-.product:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(20,49,57,.09);border-color:#dbe4e5}
-.product-media{height:190px;background:#f6f7f6;border-radius:6px;position:relative;overflow:hidden;display:grid;place-items:center}
-.product-media img{width:90%;height:90%;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 13px 10px rgba(24,44,49,.12));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.product:hover .product-media img{transform:translateY(-5px) scale(1.055) rotate(-1deg)}
-.product-tag{position:absolute;top:10px;right:10px;background:#fcece7;color:#c85e47;padding:5px 7px;border-radius:3px;font-size:9px;z-index:1}
-.favorite{position:absolute;top:8px;left:8px;width:29px;height:29px;border:0;border-radius:50%;background:#ffffffdf;color:#738087;display:grid;place-items:center;z-index:2}
-.favorite .icon{width:16px;height:16px}
-.favorite.is-favorite{color:#e36f61}
-.favorite.is-favorite .icon{fill:#e36f61}
-.product-info{padding:12px 3px 2px}
-.product-brand{font-size:9px;color:#879398;margin-bottom:5px}
-.product-name{font-size:11px;font-weight:600;line-height:1.9;min-height:42px}
-.product-meta{display:flex;align-items:center;justify-content:space-between;margin-top:9px}
-.rating{font-size:9px;color:#8b969a;display:flex;align-items:center;gap:4px}
-.rating b{color:#d39b3d;font-weight:600}
-.price{font-size:11px;font-weight:700;color:var(--brand)}
-.price small{font-size:9px;font-weight:400;color:#879398}
-.product-bottom{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #f0f2f2;margin-top:11px;padding-top:10px}
-.stock{font-size:9px;color:#6b8b73}
-.add-btn{border:0;background:#edf3f3;color:var(--brand);width:31px;height:31px;border-radius:6px;display:grid;place-items:center;transition:.2s}
-.add-btn:hover{background:var(--brand);color:white;transform:scale(1.05)}
-.add-btn .icon{width:17px;height:17px}
-.no-results{display:none;padding:35px;text-align:center;color:var(--muted);font-size:12px;background:white;border-radius:8px}
-.service-row{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:9px;margin:58px auto;padding:24px 12px}
-.service{display:flex;align-items:center;justify-content:center;gap:12px;padding:4px 10px}
-.service+.service{border-right:1px solid var(--line)}
-.service-icon{width:43px;height:43px;border-radius:50%;background:#eef3f1;color:var(--brand);display:grid;place-items:center}
-.service-icon .icon{width:21px;height:21px}
-.service strong{display:block;font-size:11px;font-weight:600}
-.service small{display:block;font-size:9px;color:var(--muted);margin-top:5px}
-.editorial{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;background:#e9eeeb;border-radius:10px;overflow:hidden;min-height:255px}
-.editorial-copy{padding:30px 38px}
-.editorial-copy .eyebrow{color:#637c70}
-.editorial h3{font-size:23px;line-height:1.8;margin:13px 0 8px}
-.editorial p{font-size:11px;line-height:2.1;color:#65736e;max-width:410px}
-.editorial-image{height:255px;overflow:hidden}
-.editorial-image img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
-.editorial:hover .editorial-image img{transform:scale(1.045)}
-footer{margin-top:65px;background:#153b45;color:white;padding:44px 0 18px}
-.footer-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:35px;padding-bottom:35px}
-.footer-brand .brand-name{color:white}
-.footer-brand p{font-size:10px;line-height:2.3;color:#b9c9cb;max-width:300px;margin-top:15px}
-footer h4{font-size:11px;margin:7px 0 16px}
-footer .footer-links a{display:block;font-size:10px;color:#bdccce;margin:12px 0}
-footer .footer-links a:hover{color:var(--lime)}
-.footer-contact{font-size:10px;color:#bdccce;line-height:2.3}
-.footer-bottom{border-top:1px solid #ffffff20;padding-top:17px;display:flex;justify-content:space-between;gap:15px;color:#a9bdc0;font-size:9px}
-.toast{position:fixed;bottom:24px;right:50%;transform:translate(50%,20px);background:#173f4a;color:white;padding:12px 19px;border-radius:7px;font-size:11px;box-shadow:0 10px 30px #0002;opacity:0;pointer-events:none;transition:.25s;z-index:120}
-.toast.show{opacity:1;transform:translate(50%,0)}
-.cart-panel{position:fixed;inset:0;z-index:110;display:none}
-.cart-panel.open{display:block}
-.cart-backdrop{position:absolute;inset:0;background:#102b32a8}
-.cart-drawer{position:absolute;right:0;top:0;bottom:0;width:min(390px,90vw);background:white;padding:22px;transform:translateX(100%);transition:transform .3s;box-shadow:-10px 0 40px #0002}
-.cart-panel.open .cart-drawer{transform:translateX(0)}
-.drawer-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:17px;border-bottom:1px solid var(--line)}
-.drawer-head h3{font-size:15px}
-.close-cart{border:0;background:#f1f4f4;border-radius:6px;width:32px;height:32px;display:grid;place-items:center}
-.cart-items{padding-top:15px}
-.cart-empty{font-size:11px;color:var(--muted);text-align:center;padding:45px 10px}
-.cart-line{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.cart-line img{width:55px;height:55px;object-fit:contain;background:#f5f7f7;border-radius:6px}
-.cart-line div{flex:1}
-.cart-line strong{font-size:10px;display:block;line-height:1.8}
-.cart-line small{font-size:9px;color:var(--muted)}
-.cart-line button{border:0;background:none;color:var(--coral);font-size:10px}
-.mobile-bottom{display:none}
-@keyframes rise{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
-@keyframes heroSettle{from{transform:scale(1.07);filter:brightness(.8)}to{transform:scale(1.025);filter:brightness(1)}}
-@media(max-width:900px){
- .head-main{gap:18px}.head-actions{gap:13px}
- .head-action span.label{display:none}
- .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
- .category-strip{grid-template-columns:repeat(3,1fr)}
- .footer-grid{grid-template-columns:1.5fr 1fr 1fr}
- .footer-grid>div:last-child{display:none}
-}
-@media(max-width:600px){
- html{scroll-padding-top:150px}
- .announcement{height:30px;font-size:9px}
- .head-main{min-height:65px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;padding:10px 0}
- .brand{min-width:0;gap:6px}.brand-mark{width:29px;height:29px;border-radius:8px}.brand-name{font-size:20px}
- .search{grid-column:1/-1;grid-row:2;height:40px;max-width:none}
- .search input{font-size:10px}
- .head-actions{grid-column:3;grid-row:1;gap:12px}
- .head-action .icon{width:20px;height:20px}
- .nav{height:39px;gap:20px;overflow:auto;scrollbar-width:none}
- .nav::-webkit-scrollbar{display:none}
- .nav a{font-size:10px}
- .nav-note{display:none}
- .hero{margin-top:13px;min-height:365px;border-radius:8px}
- .hero-photo{background-position:57% center}
- .hero-shade{background:linear-gradient(270deg,rgba(13,42,49,.95),rgba(13,42,49,.73) 62%,rgba(13,42,49,.22))}
- .hero-copy{padding:30px 23px}
- .hero h1{font-size:32px;line-height:1.65}
- .hero-copy p{font-size:10px;max-width:290px}
- .hero-index{left:16px;bottom:15px}
- .category-strip{gap:8px;margin:15px 0 39px}
- .category{min-height:105px;gap:8px;border-radius:7px}
- .category-visual{width:43px;height:43px}
- .category-visual .icon{width:23px;height:23px}
- .category span{font-size:9px}
- .section{margin:39px auto}
- .section-title{font-size:16px}
- .section-sub{font-size:9px}
- .section-head{margin-bottom:14px}
- .promo-row{grid-template-columns:1fr;gap:9px}
- .promo{min-height:165px;padding:20px;border-radius:8px}
- .promo h3{font-size:17px}
- .promo p{font-size:9px}
- .promo img{width:43%}
- .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .product{padding:8px;border-radius:7px}
- .product-media{height:145px}
- .product-name{font-size:10px;min-height:40px}
- .product-brand,.rating,.stock{font-size:8px}
- .price{font-size:10px}
- .price small{font-size:8px}
- .products-toolbar{margin-bottom:12px}
- .filter-chip{font-size:9px;padding:7px 10px}
- .service-row{grid-template-columns:1fr;gap:15px;margin:42px auto;padding:19px}
- .service{justify-content:flex-start;padding:0 9px}
- .service+.service{border-right:0}
- .editorial{grid-template-columns:1fr;gap:0}
- .editorial-copy{padding:24px}
- .editorial h3{font-size:19px}
- .editorial-image{height:180px;grid-row:1}
- .footer-grid{grid-template-columns:1fr 1fr;gap:23px}
- .footer-brand{grid-column:1/-1}
- .footer-grid>div:last-child{display:block}
- footer{padding-bottom:85px}
- .footer-bottom{flex-direction:column;text-align:center}
- .mobile-bottom{display:flex;position:fixed;bottom:0;right:0;left:0;height:62px;background:#fff;border-top:1px solid var(--line);z-index:60;justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom)}
- .mobile-bottom a,.mobile-bottom button{border:0;background:none;color:#69777c;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:8px}
- .mobile-bottom .icon{width:19px;height:19px}
- .mobile-bottom .selected{color:var(--brand)}
- .toast{bottom:76px}
-}
-@media(prefers-reduced-motion:reduce){
- *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=3.1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Store", "@id": "https://ipmessir.github.io/bokharchi/#store", "name": "بخارچی", "url": "https://ipmessir.github.io/bokharchi/", "logo": "https://ipmessir.github.io/bokharchi/logo.png", "image": "https://ipmessir.github.io/bokharchi/og-image.jpg", "description": "خرید آنلاین یخچال، لباسشویی، اسپلیت، تلویزیون، بخاری و لوازم آشپزخانه از برندهای معتبر با ضمانت اصالت کالا و ارسال به سراسر کشور.", "areaServed": "IR", "priceRange": "$$"}, {"@type": "WebSite", "@id": "https://ipmessir.github.io/bokharchi/#website", "url": "https://ipmessir.github.io/bokharchi/", "name": "بخارچی", "inLanguage": "fa-IR", "potentialAction": {"@type": "SearchAction", "target": "https://ipmessir.github.io/bokharchi/products?q={search_term_string}", "query-input": "required name=search_term_string"}}]}</script>
 </head>
-<body>
-
-<div class="announcement">ارسال به سراسر کشور <b>•</b> پشتیبانی و مشاوره پیش از خرید</div>
-
+<body data-page="home">
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h10.1l2-8H6.3"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21h4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.5a4.3 4.3 0 0 1 7.5 2.3C19.500 15.400 12 20 12 20Z"/></symbol>
+<symbol id="f-truck" viewBox="0 0 24 24"><path d="M2.5 6h11v10h-11zM13.5 9.5h4l3 3.5v3h-7"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="17" cy="17.5" r="1.7"/></symbol>
+<symbol id="f-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 2.9 8 7 9.5 4.1-1.5 7-5.2 7-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+<symbol id="f-phone" viewBox="0 0 24 24"><path d="M5 4h4l1.5 4-2 1.3a11 11 0 0 0 5.2 5.2L15 12.5l4 1.5v4a2 2 0 0 1-2 2A13 13 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+<symbol id="f-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>
 <header class="site-header">
- <div class="container head-main">
-  <a class="brand" href="#" aria-label="بخارچی، صفحه اصلی">
-   <span class="brand-mark">
-    <svg viewBox="0 0 24 24" class="icon"><path d="M4 17.5 12 4l8 13.5H4Z"/><path d="M8 17.5 12 11l4 6.5"/></svg>
-   </span>
-   <span class="brand-name">بخارچی<i>.</i></span>
-  </a>
-
-  <label class="search">
-   <svg class="icon" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
-   <input id="searchInput" type="search" placeholder="جست‌وجوی محصول، برند یا مدل..." aria-label="جست‌وجوی محصولات">
-  </label>
-
-  <div class="head-actions">
-   <button class="head-action" type="button" aria-label="حساب کاربری" onclick="showToast('بخش حساب کاربری هنوز متصل نشده است')">
-    <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.7-3.7 3.2-5.5 7.5-5.5s6.8 1.8 7.5 5.5"/></svg>
-    <span class="label">ورود / ثبت‌نام</span>
-   </button>
-   <button class="head-action cart-trigger" type="button" id="openCart" aria-label="سبد خرید">
-    <svg class="icon" viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.2h10.9L21 8H6"/><circle cx="9" cy="19" r="1.2"/><circle cx="17" cy="19" r="1.2"/></svg>
-    <span class="label">سبد خرید</span><span class="cart-bubble" id="cartCount">0</span>
-   </button>
+  <div class="wrap header-row">
+    <a class="brand" href="./" aria-label="بخارچی؛ صفحه اصلی"><img src="logo.png" alt="بخارچی" width="700" height="340"></a>
+    <form class="search" role="search" action="products" method="get">
+      <label class="sr" for="q">جستجو در فروشگاه</label>
+      <input id="q" name="q" type="search" placeholder="دنبال چه کالایی می‌گردید؟" autocomplete="off" maxlength="80">
+      <button type="submit" aria-label="جستجو"><svg class="ic"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="actions">
+      <button class="icon-btn" type="button" id="notifyBtn" aria-label="فعال‌سازی اعلان‌ها"><svg class="ic"><use href="#i-bell"/></svg><span class="dot" hidden></span></button>
+      <a class="icon-btn u-btn" href="account" id="userBtn" aria-label="حساب کاربری"><svg class="ic"><use href="#i-user"/></svg></a>
+      <a class="icon-btn" href="cart" id="cartBtn" aria-label="سبد خرید"><svg class="ic"><use href="#i-cart"/></svg><span class="badge" id="cartCount" hidden>۰</span></a>
+      <button class="icon-btn menu-btn" type="button" id="menuOpen" aria-label="باز کردن منو" aria-controls="drawer" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
+    </div>
   </div>
- </div>
-
- <div class="nav-wrap">
-  <nav class="container nav" aria-label="منوی اصلی">
-   <a class="nav-category active" href="#categories">
-    <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-    دسته‌بندی کالاها
-   </a>
-   <a href="#products">همه محصولات</a>
-   <a href="#offers">پیشنهادهای ویژه</a>
-   <a href="#services">خدمات بخارچی</a>
-   <span class="nav-spacer"></span>
-   <span class="nav-note">انتخاب مطمئن برای خانه</span>
-  </nav>
- </div>
+  <nav class="nav" aria-label="دسته‌بندی‌ها"><ul class="wrap"><li><a href="products?c=fridge">یخچال و فریزر</a></li><li><a href="products?c=washer">ماشین لباسشویی</a></li><li><a href="products?c=split">اسپلیت و کولر</a></li><li><a href="products?c=tv">تلویزیون</a></li><li><a href="products?c=heater">بخاری و گرمایش</a></li><li><a href="products?c=dishwasher">ظرفشویی</a></li><li class="nav-sale"><a href="products?sale=1">تخفیف‌ها</a></li></ul></nav>
 </header>
-
-<main>
- <section class="container hero">
-  <div class="hero-photo"></div><div class="hero-shade"></div>
-  <div class="hero-copy">
-   <span class="eyebrow">خانه، با انتخاب‌های بهتر</span>
-   <h1>برای خانه‌ات<br><span>درست انتخاب کن.</span></h1>
-   <p>از لوازم اصلی خانه تا جزئیات زندگی روزمره؛ محصولات کاربردی را با خیال راحت انتخاب کن.</p>
-   <div class="hero-ctas">
-    <a class="btn-primary" href="#products">دیدن محصولات <span>←</span></a>
-    <a class="btn-link" href="#categories">دسته‌بندی‌ها <span>←</span></a>
-   </div>
-  </div>
-  <div class="hero-index"><b>01</b> / 03</div>
- </section>
-
- <section class="container category-strip" id="categories" aria-label="دسته‌بندی محصولات">
-  <a class="category" href="#products" data-filter="یخچال">
-   <span class="category-visual"><svg class="icon" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M6 10h12M9 6v2m0 5v2"/></svg></span><span>یخچال و فریزر</span>
-  </a>
-  <a class="category" href="#products" data-filter="لباسشویی">
-   <span class="category-visual"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="2.5" width="18" height="19" rx="2"/><circle cx="12" cy="13" r="5.5"/><path d="M7 6h.01M10 6h.01"/></svg></span><span>لباسشویی</span>
-  </a>
-  <a class="category" href="#products" data-filter="تلویزیون">
-   <span class="category-visual"><svg class="icon" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="14" rx="1.5"/><path d="M8 22h8m-4-4v4"/></svg></span><span>تلویزیون</span>
-  </a>
-  <a class="category" href="#products" data-filter="اسپلیت">
-   <span class="category-visual"><svg class="icon" viewBox="0 0 24 24"><path d="M3 5.5h18v8H3zM6 17c1.2 0 1.2 2 2.5 2s1.3-2 2.5-2 1.2 2 2.5 2 1.3-2 2.5-2 1.3 2 2.5 2"/></svg></span><span>اسپلیت</span>
-  </a>
-  <a class="category" href="#products" data-filter="آشپزخانه">
-   <span class="category-visual"><svg class="icon" viewBox="0 0 24 24"><path d="M4 10h16l-1 11H5L4 10Z"/><path d="M8 10V6a4 4 0 0 1 8 0v4M9 14h6"/></svg></span><span>لوازم آشپزخانه</span>
-  </a>
-  <a class="category" href="#products" data-filter="سایر">
-   <span class="category-visual"><svg class="icon" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></span><span>سایر محصولات</span>
-  </a>
- </section>
-
- <section class="container section" id="offers">
-  <div class="section-head">
-   <div><h2 class="section-title">انتخاب‌های این روزها</h2><p class="section-sub">چند پیشنهاد برای شروع یک خرید خوب</p></div>
-   <a class="text-link" href="#products">همه محصولات <span>←</span></a>
-  </div>
-  <div class="promo-row">
-   <article class="promo promo-dark">
-    <div class="promo-copy">
-     <span class="promo-kicker">برای آشپزخانه</span>
-     <h3>جزئیاتی که<br>هر روز به کار می‌آیند</h3>
-     <p>انتخاب لوازم کاربردی و بادوام</p>
-     <a class="promo-action" href="#products">مشاهده محصولات ←</a>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="منوی سایت" aria-hidden="true">
+  <div class="drawer-head"><img src="logo.png" alt="بخارچی" width="700" height="340"><button class="icon-btn" type="button" id="menuClose" aria-label="بستن منو"><svg class="ic"><use href="#i-close"/></svg></button></div>
+  <ul><li><a href="products?c=fridge">یخچال و فریزر</a></li><li><a href="products?c=washer">ماشین لباسشویی</a></li><li><a href="products?c=split">اسپلیت و کولر</a></li><li><a href="products?c=tv">تلویزیون</a></li><li><a href="products?c=heater">بخاری و گرمایش</a></li><li><a href="products?c=dishwasher">ظرفشویی</a></li><li class="nav-sale"><a href="products?sale=1">تخفیف‌ها</a></li><li><a href="products">همه محصولات</a></li><li><a href="account">حساب کاربری</a></li><li><a href="about">درباره ما</a></li><li><a href="contact">تماس با ما</a></li></ul>
+</aside>
+<div class="notif-stack" id="notifStack" aria-live="polite"></div>
+<main id="main">
+  <h1 class="sr">بخارچی؛ فروشگاه آنلاین لوازم خانگی</h1>
+  <section class="hero" aria-label="پیشنهادهای ویژه">
+    <div class="carousel hero-c" id="hero" aria-roledescription="carousel">
+      <div class="viewport" tabindex="0"><div class="track"><a class="slide" href="product?p=fridge-samsung-01" data-model="POLARIS/W" data-brand="samsung" data-cat="fridge" aria-label="یخچال فریزر ساید بای ساید سامسونگ POLARIS/W"><img src="hero-fridge.webp" alt="یخچال فریزر ساید بای ساید سامسونگ POLARIS/W" width="1200" height="800" fetchpriority="high" draggable="false"></a><a class="slide" href="product?p=washer-tanston-05" data-model="" data-brand="tanston" data-cat="washer" aria-label="لباسشویی تمام اتوماتیک تانستن پلاس"><img src="hero-washer.webp" alt="لباسشویی تمام اتوماتیک تانستن پلاس" width="1200" height="800" loading="lazy" draggable="false"></a><a class="slide" href="product?p=split-lg-09" data-model="S186TQ" data-brand="lg" data-cat="split" aria-label="اسپلیت تک پنل دیواری ال‌جی S186TQ"><img src="hero-split.webp" alt="اسپلیت تک پنل دیواری ال‌جی S186TQ" width="1200" height="800" loading="lazy" draggable="false"></a><a class="slide" href="product?p=tv-gplus-13" data-model="GTV-55SU789N" data-brand="gplus" data-cat="tv" aria-label="تلویزیون ۵۵ اینچ DLED هوشمند جی پلاس"><img src="hero-tv.webp" alt="تلویزیون ۵۵ اینچ DLED هوشمند جی پلاس" width="1200" height="800" loading="lazy" draggable="false"></a></div></div>
+      <div class="dots" role="tablist" aria-label="انتخاب اسلاید"></div>
     </div>
-    <img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=700&q=85" alt="لوازم آشپزخانه">
-   </article>
-   <article class="promo promo-light">
-    <div class="promo-copy">
-     <span class="promo-kicker">زندگی راحت‌تر</span>
-     <h3>کارهای خانه،<br>ساده‌تر از همیشه</h3>
-     <p>محصولاتی برای آسایش روزمره</p>
-     <a class="promo-action" href="#products">انتخاب و بررسی ←</a>
-    </div>
-    <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=700&q=85" alt="ماشین لباسشویی">
-   </article>
-  </div>
- </section>
-
- <section class="container section" id="products">
-  <div class="section-head">
-   <div><h2 class="section-title">محصولات فروشگاه</h2><p class="section-sub">برای انتخاب، مقایسه و خرید</p></div>
-   <a class="text-link" href="#contact">راهنمای خرید <span>←</span></a>
-  </div>
-  <div class="products-toolbar" aria-label="فیلتر محصولات">
-   <button class="filter-chip active" data-category="همه">همه</button>
-   <button class="filter-chip" data-category="یخچال">یخچال و فریزر</button>
-   <button class="filter-chip" data-category="لباسشویی">لباسشویی</button>
-   <button class="filter-chip" data-category="تلویزیون">تلویزیون</button>
-   <button class="filter-chip" data-category="اسپلیت">اسپلیت</button>
-  </div>
-  <div class="product-grid" id="productGrid">
-   <article class="product" data-category="یخچال" data-name="یخچال فریزر ساید بای ساید">
-    <div class="product-media">
-     <span class="product-tag">پیشنهاد بخارچی</span>
-     <button class="favorite" aria-label="افزودن به علاقه‌مندی‌ها"><svg class="icon" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg></button>
-     <img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=650&q=85" alt="یخچال فریزر">
-    </div>
-    <div class="product-info"><div class="product-brand">لوازم خانگی</div><h3 class="product-name">یخچال فریزر ساید بای ساید</h3><div class="product-meta"><span class="rating"><b>★ ۴.۸</b> · منتخب مشتریان</span><span class="price">استعلام قیمت</span></div>
-     <div class="product-bottom"><span class="stock">آماده سفارش</span><button class="add-btn" aria-label="افزودن یخچال به سبد"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
-   </article>
-   <article class="product" data-category="لباسشویی" data-name="لباسشویی تمام اتوماتیک">
-    <div class="product-media">
-     <span class="product-tag">پرفروش</span>
-     <button class="favorite" aria-label="افزودن به علاقه‌مندی‌ها"><svg class="icon" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg></button>
-     <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=650&q=85" alt="ماشین لباسشویی">
-    </div>
-    <div class="product-info"><div class="product-brand">شست‌وشو و نظافت</div><h3 class="product-name">لباسشویی تمام اتوماتیک</h3><div class="product-meta"><span class="rating"><b>★ ۴.۷</b> · انتخاب محبوب</span><span class="price">استعلام قیمت</span></div>
-     <div class="product-bottom"><span class="stock">آماده سفارش</span><button class="add-btn" aria-label="افزودن لباسشویی به سبد"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
-   </article>
-   <article class="product" data-category="تلویزیون" data-name="تلویزیون هوشمند">
-    <div class="product-media">
-     <button class="favorite" aria-label="افزودن به علاقه‌مندی‌ها"><svg class="icon" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg></button>
-     <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=650&q=85" alt="تلویزیون">
-    </div>
-    <div class="product-info"><div class="product-brand">صوتی و تصویری</div><h3 class="product-name">تلویزیون هوشمند</h3><div class="product-meta"><span class="rating"><b>★ ۴.۶</b> · انتخاب کاربردی</span><span class="price">استعلام قیمت</span></div>
-     <div class="product-bottom"><span class="stock">آماده سفارش</span><button class="add-btn" aria-label="افزودن تلویزیون به سبد"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
-   </article>
-   <article class="product" data-category="اسپلیت" data-name="اسپلیت دیواری">
-    <div class="product-media">
-     <span class="product-tag">انتخاب فصل</span>
-     <button class="favorite" aria-label="افزودن به علاقه‌مندی‌ها"><svg class="icon" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg></button>
-     <img src="https://images.unsplash.com/photo-1631545806609-9f4f4f5c5a3e?auto=format&fit=crop&w=650&q=85" alt="سیستم سرمایشی">
-    </div>
-    <div class="product-info"><div class="product-brand">سرمایش و تهویه</div><h3 class="product-name">اسپلیت دیواری</h3><div class="product-meta"><span class="rating"><b>★ ۴.۷</b> · مناسب خانه</span><span class="price">استعلام قیمت</span></div>
-     <div class="product-bottom"><span class="stock">آماده سفارش</span><button class="add-btn" aria-label="افزودن اسپلیت به سبد"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
-   </article>
-  </div>
-  <div class="no-results" id="noResults">محصولی با این عبارت پیدا نشد. عبارت دیگری را امتحان کن.</div>
- </section>
-
- <section class="container editorial">
-  <div class="editorial-copy">
-   <span class="eyebrow">خرید با آگاهی بیشتر</span>
-   <h3>قبل از خرید،<br>با خیال راحت بررسی کن.</h3>
-   <p>برای انتخاب محصول مناسب، مشخصات و نیازهای خانه‌ات را در نظر بگیر. تیم بخارچی می‌تواند در مسیر انتخاب همراهت باشد.</p>
-   <a class="text-link" href="#contact" style="margin-top:15px">ارتباط با بخارچی ←</a>
-  </div>
-  <div class="editorial-image"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1100&q=85" alt="آشپزخانه روشن و مدرن"></div>
- </section>
-
- <section class="container service-row" id="services">
-  <div class="service"><span class="service-icon"><svg class="icon" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-3.5 8-8 11-4.5-3-8-6-8-11V5l8-3Z"/><path d="m8 12 2.5 2.5L16 9"/></svg></span><div><strong>تضمین اصالت کالا</strong><small>خرید با اطمینان بیشتر</small></div></div>
-  <div class="service"><span class="service-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M2 5h12v13H2zM14 9h5l3 4v5h-8z"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg></span><div><strong>ارسال سریع</strong><small>هماهنگی برای تحویل سفارش</small></div></div>
-  <div class="service"><span class="service-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-3v-6h5M4 13h5v6H6a2 2 0 0 1-2-2z"/></svg></span><div><strong>پشتیبانی مشتریان</strong><small>همراهی پیش و پس از خرید</small></div></div>
- </section>
+  </section>
+  <section class="block" aria-labelledby="catT"><div class="wrap"><h2 class="sr" id="catT">دسته‌بندی کالاها</h2><ul class="cats" id="cats"><li><a href="products?c=fridge"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-fridge"/></svg></span>یخچال و فریزر</a></li><li><a href="products?c=washer"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-washer"/></svg></span>ماشین لباسشویی</a></li><li><a href="products?c=split"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-split"/></svg></span>اسپلیت و کولر</a></li><li><a href="products?c=tv"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-tv"/></svg></span>تلویزیون</a></li><li><a href="products?c=heater"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-heater"/></svg></span>بخاری و گرمایش</a></li><li><a href="products?c=dishwasher"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-dishwasher"/></svg></span>ظرفشویی</a></li><li><a href="products?c=oven"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-oven"/></svg></span>اجاق، فر و مایکروویو</a></li><li><a href="products?c=vacuum"><span class="cat-circle"><svg aria-hidden="true"><use href="clay-icons.svg#clay-vacuum"/></svg></span>جاروبرقی</a></li></ul></div></section>
+  <section class="block block-tint" aria-labelledby="brT"><div class="wrap"><h2 class="sr" id="brT">برندها</h2><div class="brand-strip" id="brandStrip"><ul class="mq-track" id="brands"><li><a href="products?b=samsung"><span class="wm" data-color="#1428a0" dir="ltr">SAMSUNG</span><small>سامسونگ</small></a></li><li><a href="products?b=lg"><span class="wm" data-color="#a50034" dir="ltr">LG</span><small>ال‌جی</small></a></li><li><a href="products?b=gplus"><span class="wm" data-color="#2b2b2b" dir="ltr">Gplus</span><small>جی پلاس</small></a></li><li><a href="products?b=tanston"><span class="wm" data-color="#8a1c2b" dir="ltr">TANSTON</span><small>تانستن پلاس</small></a></li><li><a href="products?b=bosch"><span class="wm" data-color="#e20015" dir="ltr">BOSCH</span><small>بوش</small></a></li><li><a href="products?b=snowa"><span class="wm" data-color="#0b6eb5" dir="ltr">Snowa</span><small>اسنوا</small></a></li><li><a href="products?b=daewoo"><span class="wm" data-color="#00338d" dir="ltr">DAEWOO</span><small>دوو</small></a></li><li><a href="products?b=emersun"><span class="wm" data-color="#d4561c" dir="ltr">EMERSUN</span><small>ایمرسان</small></a></li><li><a href="products?b=haier"><span class="wm" data-color="#0a7d3e" dir="ltr">Haier</span><small>هایر</small></a></li><li><a href="products?b=hisense"><span class="wm" data-color="#00a29a" dir="ltr">Hisense</span><small>هایسنس</small></a></li><li><a href="products?b=sony"><span class="wm" data-color="#111111" dir="ltr">SONY</span><small>سونی</small></a></li><li><a href="products?b=panasonic"><span class="wm" data-color="#0041c0" dir="ltr">Panasonic</span><small>پاناسونیک</small></a></li></ul></div></div></section>
+  <section class="block" aria-labelledby="ftT"><div class="wrap"><div class="head"><h2 id="ftT">پیشنهاد ویژه</h2><a class="more" href="products">همه محصولات</a></div><ul class="products" id="featured"><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li><li class="card sk" aria-hidden="true"><div class="pic"></div><div class="l"></div><div class="l"></div><div class="l"></div></li></ul></div></section>
+  <section class="block" aria-label="تخفیف‌ها"><div class="wrap"><div class="poster"><img src="promo-discount.webp" alt="از تخفیف‌ها غافل نشو. کد تخفیف" width="1536" height="576" loading="lazy"><button class="code-hit" type="button" id="copyCode" data-code="SJ5655TF" aria-label="کپی کد تخفیف"><span>SJ5655TF</span></button></div></div></section>
+  <section class="perks" aria-label="مزایای خرید"><ul class="wrap">
+    <li><svg class="ic"><use href="#f-truck"/></svg><div><b>ارسال سریع</b><span>به همه شهرها</span></div></li>
+    <li><svg class="ic"><use href="#f-shield"/></svg><div><b>گارانتی معتبر</b><span>اصالت و سلامت کالا</span></div></li>
+    <li><svg class="ic"><use href="#f-phone"/></svg><div><b>مشاوره خرید</b><span>پاسخ به سوال‌های شما</span></div></li>
+    <li><svg class="ic"><use href="#f-card"/></svg><div><b>پرداخت اقساطی</b><span>اسنپ‌پی، دیجی‌پی، ترب‌پی</span></div></li>
+  </ul></section>
 </main>
-
-<footer id="contact">
- <div class="container">
-  <div class="footer-grid">
-   <div class="footer-brand">
-    <a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24" class="icon"><path d="M4 17.5 12 4l8 13.5H4Z"/><path d="M8 17.5 12 11l4 6.5"/></svg></span><span class="brand-name">بخارچی<i>.</i></span></a>
-    <p>بخارچی؛ انتخابی مطمئن برای تهیه لوازم خانه. هدف ما ساده‌تر کردن مسیر بررسی و خرید محصولات مورد نیاز شماست.</p>
-   </div>
-   <div class="footer-links"><h4>دسترسی سریع</h4><a href="#">صفحه اصلی</a><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#offers">پیشنهادها</a></div>
-   <div class="footer-links"><h4>راهنمای مشتریان</h4><a href="#services">خدمات فروشگاه</a><a href="#contact">پشتیبانی</a><a href="#contact">قوانین و مقررات</a></div>
-   <div class="footer-links"><h4>ارتباط با ما</h4><div class="footer-contact">برای دریافت اطلاعات و ثبت سفارش، از راه‌های ارتباطی فروشگاه استفاده کنید.</div></div>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div class="foot-row">
+      <a class="foot-brand" href="./" aria-label="بخارچی"><img src="logo.png" alt="بخارچی" width="700" height="340"></a>
+      <nav class="foot-links" aria-label="پیوندهای فوتر"><a href="products">محصولات</a><a href="products?sale=1">تخفیف‌ها</a><a href="about">درباره ما</a><a href="contact">تماس با ما</a><a href="terms">قوانین</a><a href="privacy">حریم خصوصی</a><a href="account">حساب کاربری</a></nav>
+      <div class="foot-pay" aria-label="پرداخت اقساطی"><img src="snapp-pay.webp" alt="اسنپ‌پی" width="30" height="30" loading="lazy"><img src="digi-pay.webp" alt="دیجی‌پی" width="30" height="30" loading="lazy"><img src="torob-pay.webp" alt="ترب‌پی" width="30" height="30" loading="lazy"></div>
+    </div>
+    <div class="foot-meta"><span class="fcontact"><span data-site="phone" dir="ltr" hidden></span><span data-site="email" dir="ltr" hidden></span><span data-site="address" hidden></span></span><span class="copy">© ۱۴۰۵ بخارچی<a class="dot" href="admin" rel="nofollow noindex" tabindex="-1" aria-hidden="true">•</a></span></div>
   </div>
-  <div class="footer-bottom"><span>© تمامی حقوق برای فروشگاه بخارچی محفوظ است.</span><span>طراحی فروشگاهی · بخارچی</span></div>
- </div>
 </footer>
-
-<nav class="mobile-bottom" aria-label="دسترسی سریع">
- <a class="selected" href="#"><svg class="icon" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3z"/></svg>خانه</a>
- <a href="#categories"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>دسته‌بندی</a>
- <a href="#products"><svg class="icon" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>جست‌وجو</a>
- <button type="button" id="mobileCart"><svg class="icon" viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.2h10.9L21 8H6"/><circle cx="9" cy="19" r="1.2"/><circle cx="17" cy="19" r="1.2"/></svg>سبد خرید</button>
-</nav>
-
-<div class="cart-panel" id="cartPanel" aria-hidden="true">
- <div class="cart-backdrop" id="cartBackdrop"></div>
- <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="سبد خرید">
-  <div class="drawer-head"><h3>سبد خرید شما</h3><button class="close-cart" id="closeCart" aria-label="بستن"><svg class="icon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
-  <div class="cart-items" id="cartItems"><div class="cart-empty">هنوز محصولی به سبد خرید اضافه نکرده‌اید.</div></div>
- </aside>
-</div>
-
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script>
-const $ = (s, root=document) => root.querySelector(s);
-const $$ = (s, root=document) => [...root.querySelectorAll(s)];
-const toast = $('#toast');
-let toastTimer;
-function showToast(message){
- toast.textContent=message;
- toast.classList.add('show');
- clearTimeout(toastTimer);
- toastTimer=setTimeout(()=>toast.classList.remove('show'),2200);
-}
-
-// Product filtering and live search
-let activeCategory='همه';
-function filterProducts(){
- const term=$('#searchInput').value.trim().toLocaleLowerCase('fa');
- let count=0;
- $$('.product').forEach(card=>{
-  const matchesCategory=activeCategory==='همه'||card.dataset.category===activeCategory;
-  const matchesTerm=(card.dataset.name+' '+card.innerText).toLocaleLowerCase('fa').includes(term);
-  const visible=matchesCategory&&matchesTerm;
-  card.hidden=!visible;
-  if(visible)count++;
- });
- $('#noResults').style.display=count?'none':'block';
-}
-$('#searchInput').addEventListener('input',filterProducts);
-$$('.filter-chip').forEach(button=>button.addEventListener('click',()=>{
- activeCategory=button.dataset.category;
- $$('.filter-chip').forEach(b=>b.classList.toggle('active',b===button));
- filterProducts();
-}));
-$$('.category[data-filter]').forEach(item=>item.addEventListener('click',()=>{
- activeCategory=item.dataset.filter;
- $$('.filter-chip').forEach(b=>b.classList.toggle('active',b.dataset.category===activeCategory));
- filterProducts();
-}));
-
-// Favorites
-$$('.favorite').forEach(button=>button.addEventListener('click',()=>{
- button.classList.toggle('is-favorite');
- showToast(button.classList.contains('is-favorite')?'به علاقه‌مندی‌ها اضافه شد':'از علاقه‌مندی‌ها حذف شد');
-}));
-
-// Functional demo cart (client-side only)
-const cart=[];
-function renderCart(){
- $('#cartCount').textContent=cart.reduce((sum,item)=>sum+item.qty,0);
- const box=$('#cartItems');
- if(!cart.length){box.innerHTML='<div class="cart-empty">هنوز محصولی به سبد خرید اضافه نکرده‌اید.</div>';return;}
- box.innerHTML=cart.map((item,index)=>`
-  <div class="cart-line">
-   <img src="${item.image}" alt="">
-   <div><strong>${item.name}</strong><small>تعداد: ${item.qty}</small></div>
-   <button type="button" data-remove="${index}">حذف</button>
-  </div>`).join('');
- $$('[data-remove]',box).forEach(btn=>btn.addEventListener('click',()=>{
-  cart.splice(Number(btn.dataset.remove),1);renderCart();showToast('محصول از سبد حذف شد');
- }));
-}
-$$('.add-btn').forEach(button=>button.addEventListener('click',()=>{
- const card=button.closest('.product');
- const name=$('.product-name',card).textContent;
- const image=$('img',card.querySelector('.product-media')).src;
- const existing=cart.find(item=>item.name===name);
- if(existing)existing.qty++;else cart.push({name,image,qty:1});
- renderCart();showToast('به سبد خرید اضافه شد');
-}));
-function openCart(){ $('#cartPanel').classList.add('open');$('#cartPanel').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
-function closeCart(){ $('#cartPanel').classList.remove('open');$('#cartPanel').setAttribute('aria-hidden','true');document.body.style.overflow='';}
-$('#openCart').addEventListener('click',openCart);
-$('#mobileCart').addEventListener('click',openCart);
-$('#closeCart').addEventListener('click',closeCart);
-$('#cartBackdrop').addEventListener('click',closeCart);
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart();});
-renderCart();
-
-// Gentle reveal, with reduced-motion support
-if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
- const revealObserver=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-   if(entry.isIntersecting){
-    entry.target.animate(
-     [{opacity:0,transform:'translateY(15px)'},{opacity:1,transform:'translateY(0)'}],
-     {duration:520,easing:'cubic-bezier(.2,.7,.2,1)',fill:'both'}
-    );
-    revealObserver.unobserve(entry.target);
-   }
-  });
- },{threshold:.08});
- $$('.section,.service-row,.editorial,.category').forEach(el=>revealObserver.observe(el));
-}
-</script>
+<noscript><p class="wrap">برای استفاده از فروشگاه، جاوااسکریپت مرورگر را فعال کنید.</p></noscript>
+<script src="config.js?v=3.1"></script>
+<script src="seed.js?v=3.1"></script>
+<script src="common.js?v=3.1"></script>
+<script src="app.js?v=3.1"></script>
 </body>
 </html>

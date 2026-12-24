@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /bokharchi/admin
+Disallow: /bokharchi/cart
+Disallow: /bokharchi/checkout
+Disallow: /bokharchi/pay
+Disallow: /bokharchi/account
+Sitemap: https://ipmessir.github.io/bokharchi/sitemap.xml
