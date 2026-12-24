@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بخارچی | فروش لوازم خانگی</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Tahoma, sans-serif;
+      background: #f7f8fa;
+      color: #202a35;
+    }
+    header {
+      background: white;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 15px #00000008;
+    }
+    .logo { font-size: 25px; font-weight: bold; color: #173c48; }
+    nav a {
+      text-decoration: none;
+      color: #444;
+      margin: 0 12px;
+      font-size: 14px;
+    }
+    .hero {
+      margin: 35px auto;
+      width: 90%;
+      min-height: 340px;
+      border-radius: 22px;
+      background: linear-gradient(120deg,#153b48,#326b72);
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 55px;
+    }
+    .hero h1 { font-size: 36px; margin-bottom: 18px; }
+    .hero p { color: #dce8e9; line-height: 2; }
+    .hero button {
+      margin-top: 25px;
+      padding: 13px 28px;
+      border: none;
+      border-radius: 9px;
+      background: white;
+      color: #173c48;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .section { width: 90%; margin: 55px auto; }
+    .section h2 { margin-bottom: 25px; font-size: 23px; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 20px;
+    }
+    .product {
+      background: white;
+      border-radius: 15px;
+      padding: 18px;
+      text-align: center;
+      box-shadow: 0 4px 20px #00000008;
+      transition: .3s;
+    }
+    .product:hover { transform: translateY(-6px); }
+    .product img {
+      width: 100%;
+      height: 160px;
+      object-fit: contain;
+    }
+    .product h3 { font-size: 15px; margin: 15px 0; }
+    .product p { color: #777; font-size: 13px; }
+    .services {
+      display: flex;
+      justify-content: space-around;
+      gap: 15px;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+    }
+    .services div { font-size: 14px; font-weight: bold; }
+    footer {
+      background: #173c48;
+      color: white;
+      padding: 35px 7%;
+      text-align: center;
+      line-height: 2;
+    }
+    @media(max-width:750px) {
+      nav { display: none; }
+      .hero { padding: 30px; min-height: 280px; }
+      .hero h1 { font-size: 26px; }
+      .products { grid-template-columns: repeat(2,1fr); gap: 12px; }
+      .product { padding: 10px; }
+      .product img { height: 120px; }
+      .services { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">بخارچی</div>
+  <nav>
+    <a href="#">صفحه اصلی</a>
+    <a href="#">محصولات</a>
+    <a href="#">درباره ما</a>
+    <a href="#">تماس با ما</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>خانه‌ای هوشمند، زندگی آسان‌تر</h1>
+    <p>خرید جدیدترین لوازم خانگی با بهترین کیفیت و قیمت مناسب</p>
+    <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+      مشاهده محصولات
+    </button>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <h2>محصولات منتخب</h2>
+  <div class="products">
+    <div class="product">
+      <img src="https://placehold.co/300x200?text=Refrigerator" alt="یخچال">
+      <h3>یخچال فریزر</h3>
+      <p>مشاهده محصولات</p>
+    </div>
+    <div class="product">
+      <img src="https://placehold.co/300x200?text=Washing+Machine" alt="لباسشویی">
+      <h3>ماشین لباسشویی</h3>
+      <p>مشاهده محصولات</p>
+    </div>
+    <div class="product">
+      <img src="https://placehold.co/300x200?text=Television" alt="تلویزیون">
+      <h3>تلویزیون</h3>
+      <p>مشاهده محصولات</p>
+    </div>
+    <div class="product">
+      <img src="https://placehold.co/300x200?text=Air+Conditioner" alt="کولر گازی">
+      <h3>اسپلیت و کولر گازی</h3>
+      <p>مشاهده محصولات</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="services">
+    <div>✓ تضمین اصالت کالا</div>
+    <div>🚚 ارسال سریع</div>
+    <div>☎ پشتیبانی مشتریان</div>
+  </div>
+</section>
+
+<footer>
+  <h2>بخارچی</h2>
+  <p>تجربه‌ای مطمئن از خرید لوازم خانگی</p>
+  <small>© تمامی حقوق برای فروشگاه بخارچی محفوظ است.</small>
+</footer>
+
+</body>
+</html>
